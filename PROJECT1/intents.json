@@ -1,0 +1,24 @@
+{
+  "intents": [
+    {
+      "tag": "admission",
+      "patterns": ["how to get admission", "admission process"],
+      "responses": ["Admissions open in June. Apply through the college website."]
+    },
+    {
+      "tag": "fees",
+      "patterns": ["what is fee", "fee structure"],
+      "responses": ["Annual fee is ₹75,000 for BTech."]
+    },
+    {
+      "tag": "timings",
+      "patterns": ["college timing", "working hours"],
+      "responses": ["College timing is 9 AM to 4 PM."]
+    },
+    {
+      "tag": "bye",
+      "patterns": ["bye", "exit"],
+      "responses": ["Goodbye! Have a great day."]
+    }
+  ]
+}

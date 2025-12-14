@@ -1,0 +1,16 @@
+<script>
+function sendMessage(text = null) {
+    const input = document.getElementById("userInput");
+    const msg = text || input.value;
+
+    fetch(`/get?msg=${msg}`)
+        .then(response => response.text())
+        .then(reply => {
+            document.getElementById("chatArea").innerHTML +=
+                `<p><b>You:</b> ${msg}</p>
+                 <p><b>Bot:</b><br>${reply.replace(/\n/g, "<br>")}</p>`;
+        });
+
+    input.value = "";
+}
+</script>
